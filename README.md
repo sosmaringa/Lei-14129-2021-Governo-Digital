@@ -2,6 +2,8 @@
 
 Lei nº 14.129, de 29 de março de 2021 (Governo Digital — dispõe sobre princípios, regras e instrumentos para o Governo Digital e para o aumento da eficiência pública) — texto compilado, em áudio, em português, lida do início ao fim.
 
+Áudio produzido em 12 de dezembro de 2026.
+
 **Ouça online:** https://sosmaringa.github.io/Lei-14129-2021-Governo-Digital/
 
 ## O áudio
@@ -10,7 +12,7 @@ Lei nº 14.129, de 29 de março de 2021 (Governo Digital — dispõe sobre princ
 - Duração total: 1h01m15s (7.572 palavras).
 - Em uma única parte para ouvir online ou baixar em MP3.
 - Texto oficial: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm
-- Áudio produzido em 12 de dezembro de 2026. Os 6 itens vetados são anunciados como "Vetado"; não há itens revogados. Os arts. 32 e 35, vetados e depois promulgados, são lidos no texto promulgado.
+- Os 6 itens vetados são anunciados como "Vetado"; não há itens revogados. Os arts. 32 e 35, vetados e depois promulgados, são lidos no texto promulgado.
 
 ## Partes
 
